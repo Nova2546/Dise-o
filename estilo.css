@@ -1,0 +1,40 @@
+body {
+    background-color: #423870;
+    font-family: Cambria;
+    font-size: 14px;
+}
+input {
+    font-family: Cambria;
+    font-size: 14px;
+}
+#login {
+    margin: 50px auto;
+    width: 400px;
+}
+#login h2 {
+    background-color: #000;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+}
+#login fieldset {
+    background-color: #fff;
+    padding: 20px;
+    border: none;
+}
+#login fieldset input[type="email"], #login fieldset input[type="password"] {
+    border: none;
+    background-color: #000;
+    color: #fff;
+    padding: 4px;
+    width: 328px;
+}
+#login fieldset input[type="submit"] {
+    background-color: #000;
+    color: #fff;
+    display: block;
+    margin: 0 auto;
+    padding: 4px;
+    width: 100px;
+}
